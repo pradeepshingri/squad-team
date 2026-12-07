@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Squad - Team Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. NAVBAR -->
+  <header class="navbar">
+    <a class="logo" href="#home">SQUAD.</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#team">Team</a>
+      <a href="#box">Projects</a>
+      <a href="#box">Contact</a>
+    </nav>
+  </header>
+
+  <main class="workspace" id="home">
+
+    <!-- 2. LEFT SIDE: carousel -->
+    <section class="left" id="team">
+      <h1>Meet the Squad.</h1>
+      <p class="subtitle">Four builders, distinct crafts. Click a member to explore their Biodata/portfolio.</p>
+
+      <!--
+        EDIT YOUR TEAM HERE (only change the data-... values and the image name).
+        The first member in the list starts in the center.
+      -->
+      <div class="stage">
+        <button class="member"
+          data-name="Sagar Kumbi" data-role="5th sem CSE Student"
+          data-tagline="SKSVMCET AGADI COLLEGE"
+          data-biodata="https://sagarkumbi2005-alt.github.io/MyResume/"
+          data-portfolio="https://sagarkumbi2005-alt.github.io/portfolio/">
+          <img src="SK.png" alt="Sagar Kumbi">
+        </button>
+
+        <button class="member"
+          data-name="Pradeep Shingri" data-role="5th sem CSE Student"
+          data-tagline="SKSVMCET AGADI COLLEGE"
+          data-biodata="https://pradeepshingri.github.io/Pradeep-biodata/"
+          data-portfolio="https://pradeepshingri.github.io/PS--Portfolio/">
+          <img src="PS.png" alt="Pradeep Shingri">
+        </button>
+
+        <button class="member"
+          data-name="Ranjita Pattanshetti" data-role="5th sem CSE Student"
+          data-tagline="SKSVMCET AGADI COLLEGE"
+          data-biodata="https://ranjitapattanashetti961-create.github.io/RS-biodata/"
+          data-portfolio="https://ranjitapattanashetti961-create.github.io/RP-portfolio/">
+          <img src="RP.png" alt="Ranjita Pattanshetti">
+        </button>
+
+        <button class="member"
+          data-name="Jyoti Ganji" data-role="5th sem CSE Student"
+          data-tagline="SKSVMCET AGADI COLLEGE"
+          data-biodata="https://ganjijyoti08-bit.github.io/myresume/"
+          data-portfolio="https://jyotiganji.github.io/JG--portfolio/">
+          <img src="JG.png" alt="Jyoti Ganji">
+        </button>
+      </div>
+
+      <!-- Bottom controls -->
+      <div class="controls">
+        <div class="arrows">
+          <button class="arrow" id="prev" aria-label="Previous member">←</button>
+          <button class="arrow" id="next" aria-label="Next member">→</button>
+        </div>
+        <div class="pager">
+          <button>01</button>
+          <button>02</button>
+          <button>03</button>
+          <button>04</button>
+          <span class="current" id="current"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. RIGHT SIDE: box with 2 buttons -->
+    <aside class="right">
+      <div class="box" id="box">
+        <h2 id="name"></h2>
+        <p class="role" id="role"></p>
+        <p class="status"><span class="dot"></span><span id="tagline"></span></p>
+        <a class="btn outline" id="bioBtn" href="#" target="_blank" rel="noopener">Biodata</a>
+        <a class="btn solid" id="portBtn" href="#" target="_blank" rel="noopener">Portfolio</a>
+      </div>
+    </aside>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
